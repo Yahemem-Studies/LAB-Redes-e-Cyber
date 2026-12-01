@@ -1,5 +1,3 @@
-[Estudos de Redes - Dia 30/11/26]
-
 # Redes: Dia 01 (30/11/2026) 
 
 ## Modelo OSI
@@ -28,9 +26,10 @@ O modelo TCP/IP é o que a internet usa de fato. Tem 4 camadas, que agrupam as 7
 | Acesso à rede | 2 e 1 | Endereçamento físico (MAC) e transmissão dos bits no meio | Quadro (frame) e bit | Ethernet, Wi-Fi, ARP | Switches, placas de rede, cabos | A entrega local e a estrada física |
 
 
-## Tipos de Dados ( data types ) :
-|---|---|
+## Tipos de dados pessoais (data types)
 
-| 1° | Dados Volubtários ( Volunteer data ) | Dados que você fornece de maneira consciente, sabendo o que está fornecendo e para quem.
-| 2° | Dados Inferidos ( Infered Data ) | Dados que estão sendo coletados pela susas atividades, Como utilização de cartões de crédito ( mostrando onde está, onde a compra foi feita e o padrão de consumo)
-| 3° | Dados de observação ( Observed Data ) | Dados que são gerados pela captura de informações individuais, por exemplo serviço de localização do celular.
+| Tipo | Nome em inglês | Descrição | Exemplo |
+|---|---|---|---|
+| Voluntários | Volunteered data | Dados que você fornece de forma consciente, sabendo o que entrega e para quem | Perfil em rede social, formulário de cadastro |
+| Observados | Observed data | Dados gerados pela captura das suas ações, sem que você os informe diretamente | Localização do celular, histórico de compras no cartão de crédito |
+| Inferidos | Inferred data | Dados deduzidos pela análise dos voluntários e observados | Score de crédito, perfil de consumo |
