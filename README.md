@@ -26,7 +26,7 @@ Criar um portfólio e aprofundar meus conhecimentos em redes e cybersecurity. A 
 - [30/11/2026: Modelo OSI e TCP/IP](Redes/30-11-26.md)
 
 ### Cybersecurity
-- [30/11/2026: Tipos de dados, cubo de McCumber](Cybersecurity/30-11-26.md)
+- [30/11/2026: Tipos de dados, cubo de McCumber](Cybersecurity/Tipos de dados, Cubo de McCumber.md)
 
 ## Cursos e certificações
 - Cisco Networking Academy, Networking Basics: em andamento
