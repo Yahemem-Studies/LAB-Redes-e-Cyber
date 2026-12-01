@@ -33,4 +33,21 @@ Modelo com 9 elementos, divididos em 3 eixos de 3 itens.
 | Princípio | Descrição | Métodos |
 |---|---|---|
 | Confidencialidade | Conjunto de regras que evita a divulgação de dados sensíveis para pessoas, recursos ou processos não autorizados | Criptografia de dados, processo de identidade e autenticação de dois fatores |
-| Integridade | Garante que as informações ou os processos do sistema sejam protegidos contra modificações intencionais ou acidentais | Função hash ou soma de
+| Integridade | Garante que as informações ou os processos do sistema sejam protegidos contra modificações intencionais ou acidentais | Função hash ou soma de verificação |
+| Disponibilidade | Os usuários autorizados conseguem acessar os sistemas e dados de onde estiverem e quando precisarem | Manter sistemas operacionais e softwares atualizados. **NUNCA ESQUEÇA O BACKUP** |
+
+### Estados dos dados
+
+| Estado | Também chamado | Descrição | Exemplo |
+|---|---|---|---|
+| Armazenamento | Dados em repouso | Dados guardados na memória ou em dispositivo de armazenamento permanente | Disco rígido, SSD |
+| Transmissão | Dados em trânsito | Dados que trafegam entre sistemas de informação | E-mail sendo enviado |
+| Processamento | Dados em processo | Dados que estão sendo utilizados para executar uma operação | Atualizar um registro do banco de dados |
+
+### Salvaguardas
+
+| Salvaguarda | Descrição |
+|---|---|
+| Tecnologia | Soluções de software e hardware |
+| Políticas | Medidas administrativas para informar e conscientizar o lado humano, criando uma base de informações para que se tenha um padrão de respostas a incidentes |
+| Conscientização | Treinamento e educação: medidas adotadas por uma organização para garantir que os usuários conheçam as possíveis ameaças e as ações que podem tomar para proteger as informações |
