@@ -26,10 +26,4 @@ O modelo TCP/IP é o que a internet usa de fato. Tem 4 camadas, que agrupam as 7
 | Acesso à rede | 2 e 1 | Endereçamento físico (MAC) e transmissão dos bits no meio | Quadro (frame) e bit | Ethernet, Wi-Fi, ARP | Switches, placas de rede, cabos | A entrega local e a estrada física |
 
 
-## Tipos de dados pessoais (data types)
 
-| Tipo | Nome em inglês | Descrição | Exemplo |
-|---|---|---|---|
-| Voluntários | Volunteered data | Dados que você fornece de forma consciente, sabendo o que entrega e para quem | Perfil em rede social, formulário de cadastro |
-| Observados | Observed data | Dados gerados pela captura das suas ações, sem que você os informe diretamente | Localização do celular, histórico de compras no cartão de crédito |
-| Inferidos | Inferred data | Dados deduzidos pela análise dos voluntários e observados | Score de crédito, perfil de consumo |
