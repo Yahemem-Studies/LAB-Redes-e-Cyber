@@ -1,1 +1,16 @@
+[Estudos de Redes - Dia 30/11/26]
+
+Redes --> Tabela OSI e TCP/IP, modelos de transmissão e tipos de data.
+
+Tabela OSI em resumo é uma tabela de padronização para maneira de comunicação, a mesma possuí 7 Layers, irei descrever do 7° até o 1°
+
+| Camada | Nome | Função | PDU | Exemplos | Equipamentos
+
+| 7° | Aplicação | Interface de rede para softwares e usuários finais | Dados/Mensagens | HTTP,HTTPS,FTP,SMTP,POP3,DNS | Gateways, Firewalls de aplicação. Resumo : Ponte direta entre os programas que usamos todo dia.
+| 6° | Apresentação | Formatação, Tradução, Criptografia e Compreensão de dados | Dados | Json,HTML,CSV,TLS/SSL,JPEG | Gateways Resumo: Tradutor e Segurança.
+| 5° | Sessão | Estabelece, mantem, sincroniza e encerra sessões entre aplicações | Dados | NetBIos, RPC, SMB, NFS | Gateways Resumo : Organizador de chamada.
+| 4° | Transporte | Entrega ponta a ponta, controle de fluxo e confiabilidade | Segmento (TCP) e Datagrama ( UDP) | TCP e UDP | Firewalls, Loadbalancers Resumo : Serviço de entrega / Logística de rede
+| 3° | Rede | Endereçamento lógico e roteamento entre diferentes Redes | Pacote | Ipv4,Ipv6,ICMP,OSPF,BGP | Roteadores, Switches Layer 3  Resumo : Coloca o endereço de origem e de destino (igual uma encomenda)
+| 2° | Enlace de dados | Endereçamento físico (MAC), Controle de acesso ao meio e detecção de erros da mesma rede | Quadro (Frame) | Ethernet, Wifi (IEEE 802.11) MAC, LLC | Switches, Bridges e placas de rede Resumo : Entregador local que usa o endereço MAC para levar os dados na mesma rede.
+| 1° | Física | Transmissão de bits brutos por sinais elétricos, ópticos ou rádio | Bit | Cabos (par trançado, fibra óptica), Bluetooth, NFC, sinais de rádio | Hubs, Repetidores, cabos e conectores Resumo : A estrada por onde os dados viajam em forma de impulsos e ondas.
 
