@@ -7,6 +7,14 @@ Tipos de dados corporativos, cubo de McCumber.
 2. **Propriedade intelectual:** marcas registradas, patentes.
 3. **Dados financeiros:** número de conta, CVV, movimentações, investimentos e afins.
 
+## Tipos de dados pessoais (data types)
+
+| Tipo | Nome em inglês | Descrição | Exemplo |
+|---|---|---|---|
+| Voluntários | Volunteered data | Dados que você fornece de forma consciente, sabendo o que entrega e para quem | Perfil em rede social, formulário de cadastro |
+| Observados | Observed data | Dados gerados pela captura das suas ações, sem que você os informe diretamente | Localização do celular, histórico de compras no cartão de crédito |
+| Inferidos | Inferred data | Dados deduzidos pela análise dos voluntários e observados | Score de crédito, perfil de consumo |
+
 ## Cubo de McCumber
 Modelo com 9 elementos, divididos em 3 eixos de 3 itens.
 
