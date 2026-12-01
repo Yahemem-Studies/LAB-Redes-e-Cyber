@@ -1,8 +1,10 @@
 [Estudos de Redes - Dia 30/11/26]
 
-Redes --> Tabela OSI e TCP/IP, modelos de transmissão e tipos de data.
+# Redes: Dia 01 (30/11/2026) 
 
-## Modelo OSI em resumo é uma tabela de padronização para maneira de comunicação, a mesma possuí 7 Layers, irei descrever do 7° até o 1°
+## Modelo OSI
+
+O modelo OSI é um padrão que organiza a comunicação em rede. Ele possui 7 camadas, descritas aqui da 7ª até a 1ª:
 
 | Camada | Nome | Função | PDU | Exemplos | Equipamentos | Resumo |
 |---|---|---|---|---|---|---|
@@ -24,3 +26,11 @@ O modelo TCP/IP é o que a internet usa de fato. Tem 4 camadas, que agrupam as 7
 | Transporte | 4 | Entrega ponta a ponta, controle de fluxo e confiabilidade | Segmento (TCP) e datagrama (UDP) | TCP, UDP | Firewalls, load balancers | A logística da entrega, que garante (TCP) ou não (UDP) que chegou |
 | Internet | 3 | Endereçamento lógico e roteamento entre redes | Pacote | IPv4, IPv6, ICMP, OSPF | Roteadores, switches layer 3 | O endereço de origem e destino da encomenda |
 | Acesso à rede | 2 e 1 | Endereçamento físico (MAC) e transmissão dos bits no meio | Quadro (frame) e bit | Ethernet, Wi-Fi, ARP | Switches, placas de rede, cabos | A entrega local e a estrada física |
+
+
+## Tipos de Dados ( data types ) :
+|---|---|
+
+| 1° | Dados Volubtários ( Volunteer data ) | Dados que você fornece de maneira consciente, sabendo o que está fornecendo e para quem.
+| 2° | Dados Inferidos ( Infered Data ) | Dados que estão sendo coletados pela susas atividades, Como utilização de cartões de crédito ( mostrando onde está, onde a compra foi feita e o padrão de consumo)
+| 3° | Dados de observação ( Observed Data ) | Dados que são gerados pela captura de informações individuais, por exemplo serviço de localização do celular.
