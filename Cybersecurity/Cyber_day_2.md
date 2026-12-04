@@ -1,76 +1,65 @@
-[Dia 04/12/2026]
+# Cybersecurity: 04/12/2026
 
-Resumo do dia : Tipos de Malwares,  Ataques de senhas, Dispositivos de segurança, Tipos de Firewall e Sistema IDS e IPS
+Resumo do dia: tipos de malware, ataques de senha, dispositivos de segurança, tipos de firewall e sistemas IDS e IPS.
 
-Tipos de malware : 
+## Tipos de malware
 
-Spyware : Feito para rastrear e monitorar você, monitorando sua atividade on-line e pode registrar todas as teclas que você presisona, bem como parturar quase todos os seus dados, incluindo informações pessoais confidenciais, como dados bancários Online.
-Como ele faz isso  ? Modificando as configurações de segurança do seu dispositivos, muitas vezes o spyware se junta a um software legitmo ou a cabalos de troia. 
+| Tipo | Descrição |
+|---|---|
+| Spyware | Feito para rastrear e monitorar você: acompanha sua atividade on-line e pode registrar todas as teclas pressionadas, além de capturar quase todos os seus dados, incluindo informações pessoais confidenciais, como dados bancários on-line. Faz isso modificando as configurações de segurança do dispositivo, e muitas vezes se junta a um software legítimo ou a cavalos de troia |
+| Adware | Normalmente instalado junto com algumas versões de software. Projetado para exibir anúncios automaticamente ao usuário, em geral pelo navegador (enche a tela de anúncios e normalmente vem com spyware) |
+| Backdoor | Usado para obter acesso não autorizado, ignorando os procedimentos de autenticação. Com isso, hackers obtêm acesso remoto a recursos de uma aplicação e podem emitir comandos remotos no sistema. Funciona em segundo plano e normalmente é difícil de detectar |
+| Ransomware | "Sequestra" a máquina, criptografando os dados e liberando-os apenas após o pagamento de um resgate |
+| Scareware | Usa o medo do usuário para fazê-lo realizar uma ação específica, infectando o computador por meio de um executável que promete reverter a situação |
+| Rootkit | Cria um backdoor no dispositivo para que invasores acessem remotamente, alterem privilégios e modifiquem arquivos do sistema |
+| Vírus | Programa que é executado e se replica em outros arquivos, podendo destruir arquivos ou fazer imagens aparecerem na tela (pode ser nocivo ou não) |
+| Cavalo de Troia | Parece um software legítimo, mas, assim que executado, começa a explorar os privilégios do usuário |
+| Worm | Malware que se replica de uma máquina para outra. Após a infecção inicial causada pelo usuário, não exige mais a participação dele e se espalha rapidamente pela rede |
 
-Adware : Normalmente instaldo com algumas versões de softare é projetado para fornecer anúncios automaticamente ao usuário, normalmente através de um navegador web ( ele enche sua tela de anuncions, normalmente vem com Spyware ). 
+## Outros ataques
 
-Backdoor : é usado para obter acesso não autorizado, ignorarndo os procedimento de autenticação. Como resultado, hackers podem obter acesso remoto a recursos em uma aplicação e emitir comandos de sistema remoto, Funciona em segundo plano (normalmenteé difíficl de se detectar)
+| Ataque | Descrição |
+|---|---|
+| Man-in-the-middle (MITM) | O invasor assume o controle do dispositivo sem que o usuário saiba e redireciona os dados para o seu próprio dispositivo. Existe também a versão mobile, o MITMO |
+| SEO poisoning | Usa plataformas de busca, como o Google, para direcionar usuários a páginas mal-intencionadas, impulsionando a página com palavras-chave e monitoramento de tendências |
 
-Ramsonware : " Sequestra' sua maquina, criptografando os dados e liberando apenas após receber uma espécie da pagamento.
+## Tipos de ataques de senha
 
-Scareware : Utiliza o medo do usuário para fazer o mesmo realizar uma ação especifica, infectando seu computador atráves de um executavel que promete reverter a situação. 
+| Ataque | Descrição |
+|---|---|
+| Password spraying | Usa senhas comuns em vários usuários até conseguir acesso a alguma conta |
+| Ataque de dicionário | Testa sistematicamente cada palavra de um dicionário, ou de uma lista de palavras frequentes, como senha, tentando invadir uma conta protegida |
+| Força bruta (brute force) | Testa todas as combinações possíveis de letras, números e símbolos no espaço da senha até conseguir acesso |
+| Rainbow table (arco-íris) | As senhas não são armazenadas em texto puro, e sim como hash (valor numérico que identifica os dados). O ataque usa uma tabela de hashes pré-computados e compara até encontrar uma correspondência |
+| Interceptação de tráfego | Intercepta texto sem formatação ou criptografia durante uma comunicação para obter informações ou até acesso |
 
-Rootkit : Este é responsável por criar um backdoor em seu dispositivo para que os invasores o utilizem acessando remotamente e alterando privilegios e modificar os arquivos dos sistemas. 
+## Dispositivos de segurança
 
-Vírus : É um progrmama de computdaro que é executado e se replica em outros arquivos, podendo destruir arquivos ou fazer imagens aparecerem em sua tela. ( pode ser nocivo ou não )
+| Dispositivo | Descrição |
+|---|---|
+| Roteadores | Usados principalmente para interconectar segmentos de rede, mas geralmente também oferecem recursos básicos de filtragem de tráfego. Ajudam a definir quais computadores de um segmento podem se comunicar com quais outros segmentos |
+| Firewall | Analisa melhor o tráfego de rede e identifica comportamentos mal-intencionados que precisam ser bloqueados. Pode aplicar políticas de segurança sofisticadas ao tráfego que passa por ele |
+| IPS (prevenção de intrusão) | Usa um conjunto de assinaturas de tráfego para identificar e bloquear tráfego e ataques mal-intencionados |
+| VPN (rede privada virtual) | Permite que funcionários remotos usem um túnel criptografado seguro em seus computadores móveis e se conectem com segurança à rede da empresa. Também pode interconectar filiais à rede central |
 
-Cavalo de troia : Parece ser um software legitimo, mas assim que executado começa a explorar privilégios de usuário. 
+## Tipos de firewall
 
-Worms : Malware que se replica de uma maquia a outra, após a infecção inicial causada pelo usuário, não exigem a participação do usuário e se espalham rapidamente pela rede. 
+| Tipo | Descrição |
+|---|---|
+| Camada de rede | Filtra as comunicações com base nos endereços IP de origem e destino |
+| Camada de transporte | Filtra as comunicações com base nas portas de origem e destino e nos estados das conexões |
+| Camada de aplicação | Filtra as comunicações de acordo com o aplicativo ou programa em serviço |
+| Sensível ao contexto (context-aware) | Filtra as aplicações com base no usuário, dispositivo, função, tipo de aplicativo e perfil de ameaça |
+| Servidor proxy | Filtra solicitações de conteúdo da web, como URLs, nomes de domínio e tipos de mídia |
+| Servidor proxy reverso | Fica na frente de servidores web e os protege, oculta, descarrega e distribui o acesso a eles |
+| NAT (Network Address Translation) | Oculta ou mascara os endereços privados dos hosts da rede |
+| Baseado em host | Filtra portas e chamadas de serviço em um único sistema operacional |
 
-Man in the middle ( MITM) : Invasor assume o dispositivo sem que o usuário saiba e redicericona os dados para seu dispositio ( este tipo de invasão também tem a versão Mobile MITMO)
+## IDS e IPS
 
-SEO Poisoning : Utiliza plataformas de pesquisa como google, para realizar o direcionamento de usuários para paginas mal intencionadas. Faz isso impulsionando essa página através de palavras chaves de pesquisa e monitoramento de tedencias.
+| Sistema | Descrição |
+|---|---|
+| IDS (sistema de identificação de intrusão) | Pode ser um dispositivo dedicado ou uma ferramenta em um servidor, firewall ou sistema operacional, como Windows ou Linux. Varre os dados comparando com um banco de regras ou assinaturas de ataque, em busca de tráfego malicioso. Se detecta correspondência, registra a detecção e cria um alerta para o administrador. **Não toma nenhuma ação e, portanto, não impede o ataque: apenas notifica** |
+| IPS (sistema de prevenção de intrusão) | Pode bloquear ou negar tráfego com base em uma regra ou em correspondência de assinatura |
 
-Tipos de ataques de senha : 
-
-Password spraying : Utiliza senhas comuns em Varios usuários até conseguir acesso a alguma conta. 
-
-Ataquece Dicionário : um hacker testa sistematicamente acada palavra do dicionário ou uma lista de palavaras com ferqueência, como senha na tentativa de invadir uma conta protegida por ela. 
-
-Brute force attack ( ataque de força bruta) : Utiliza todas as combinações possíveis de letras, números e simbolos no espaço da senha até conseguir acesso.
-
-Rainbow attack (Ataque Arco-iris) : Senhas em sistema não são armazenadas em texto sem formatação, mas sim em HASH (HASH = valores numericos que iedenitificam exclusivamente dados), O ataque arco-iris é quando se usa um dicinário de hashes pré computados e suas senhas fazendo uma comparação até que se tenha uma correspondência.
-
-Interceptação de Trafego : Interceptar um texto sem formatação ou criptografia dentro de uma comunicação para obter informações ou até mesmo acesso. 
-
-
-Dispositivos de segurança : 
-
-Roteadores : Emboras os roteadores seja usados principalmente para interconectar vários segmentos de redes, eles geralmente também fornecem recusrsos básicos de filtragem de trafégo. Essas informações podem ajudá-lo a definir quais computadores de um detereminado segmento de rede pode se comunicar com quais segmentos de rede.
-
-Firewall : os firewalls podem analisa melhor o rafégo de rede e identificar comportamentos mal intencionados que precisam ser bloqueados. Os firewalls podem ter politicas de segurança sofisticadas aplicadas no trafego que passa por eles. 
-
-Sistema IPS (  prevensão de invasão ) : Os sistemas IPS usuam um conjunto de assinaturas de trafego que correspondem e bloqueiam tráfego e ataques mal-intencionados. 
-
-Redes Privadas Virtuais ( VPN ) :  O sistema de VPN oernute que os funcionarios remotos usem um túnel cirptografado seguro em seus computadores móveis e se conectem com segurança à rede da empresa. O sistema VPN também pode interconectar com segurança a filias na rede central.
-
-Tipos de Firewall : 
-
-Firewall de camada de rede : isso filtra as comunicações com base nas endereços de IP de origem e destino
-
-Firewall de camada de transporte : Filtras as comunicações com base nas portas de dados de origem e destino bem como nos estados de conexões
-
-Firewall de camada de aplicação : Filtra as comunicações de acordo com um aplicativo/ programa em serviço
-
-Firewall sensível ao contexto ( Context-aware ) : Filtra as aplicações com base no usuário, dispositivo, função, tipo de aplicativo e prefil de ameaça. 
-
-Servidor Proxy : Filtras solicitações de conúda da web como URL'S, nomes de dmonio e tipos de midia
-
-Servidor Proxy reverso : Colocados na frente de servidos web, os servidores proxy reversos protegem, ocultam, descarregam e distribuim o acesso aos servidores web. 
-
-Network address Translation ( NAT ) firewall : Este firewall oculta ou mascara endereços privados dos hosts da rede. 
-
-Firewall baseado em host : Filtra portas e chamdas de serviços em um único sistema operacional. 
-
-Sistema IDS e IPS 
-
-Sistema IDS ( Sistema de identifcação de intrusão ) : Pode ser um dispositivo dedidcado ou uma das várias ferramentas em um servidor, firewall ou até mesmo um sistema operacional de computador host, como windows ou linux, que faz a varredura de dados em um banco de dados de regras ou assinaturas de ataque, uma busca trafégo malicioso.
-Se uma corresponcia for detectada o IDS registrará a detecção de registros e criara um alerta para o administrador de rede. Ele não tomara nenhuma ação portanto, não impedira o ataque. IDS apenas notifica.
-
-Sistema IPS ( Sistema de prevenção de invasão ) : Um IPS pode bloquer ou negar tráfego com base um uma regre positiva o ucorresposndencia de assinatura. Um dos sistemas mais famosos de IDS/IPS é o SNORT
+Um dos sistemas de IDS/IPS mais famosos é o **Snort**.
