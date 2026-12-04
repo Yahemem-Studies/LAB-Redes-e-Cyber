@@ -11,7 +11,7 @@ Resumo do dia: tipos de malware, ataques de senha, dispositivos de segurança, t
 | Backdoor | Usado para obter acesso não autorizado, ignorando os procedimentos de autenticação. Com isso, hackers obtêm acesso remoto a recursos de uma aplicação e podem emitir comandos remotos no sistema. Funciona em segundo plano e normalmente é difícil de detectar |
 | Ransomware | "Sequestra" a máquina, criptografando os dados e liberando-os apenas após o pagamento de um resgate |
 | Scareware | Usa o medo do usuário para fazê-lo realizar uma ação específica, infectando o computador por meio de um executável que promete reverter a situação |
-| Rootkit | Cria um backdoor no dispositivo para que invasores acessem remotamente, alterem privilégios e modifiquem arquivos do sistema |
+| Rootkit | Cria um backdoor no dispositivo para que invasores acessem remotamente, alterem privilégios e modifiquem arquivos do sistema ( difícil de ser detectado ) |
 | Vírus | Programa que é executado e se replica em outros arquivos, podendo destruir arquivos ou fazer imagens aparecerem na tela (pode ser nocivo ou não) |
 | Cavalo de Troia | Parece um software legítimo, mas, assim que executado, começa a explorar os privilégios do usuário |
 | Worm | Malware que se replica de uma máquina para outra. Após a infecção inicial causada pelo usuário, não exige mais a participação dele e se espalha rapidamente pela rede |
